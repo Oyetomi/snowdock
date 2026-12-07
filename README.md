@@ -25,7 +25,7 @@ Falling crystalline snowflakes, sculpted 3D snowbanks, a snowman, a candlelit sn
 
 - **Strictly docked at the bottom** — Hugs only the bottom strip of your IDE right above the status bar, with a smooth feathered fade so your code editor stays 100% unobstructed.
 - **100% click-through & non-activating** — Never steals keyboard focus, never blocks a click, scroll, drag, or hover. Automatically hides the instant you switch away from your IDE (~0.4% idle CPU).
-- **Works across 17+ macOS IDEs & terminals** — Automatically detects and aligns to each editor's bottom status bar height (Zed, VS Code, Cursor, Windsurf, Xcode, JetBrains, Ghostty, iTerm2, Warp, and more).
+- **Works across 16+ macOS IDEs & terminals** — Automatically detects and aligns to each editor's bottom status bar height (Zed, VS Code, Cursor, Windsurf, Xcode, JetBrains, Ghostty, iTerm2, Warp, and more).
 - **Real winter village diorama** — Sculpted multi-layer 3D snowbanks with diamond-dust glints, a cozy Snowman (fluttering knit scarf, waving twig arm, snow-topped hat), a 3-tower candlelit Snow Castle with fluttering pennants, an ice-block Igloo with warm lantern glow, swaying snow-laden alpine pines, and rotating 6-point ice crystal snowflakes.
 - **Siberian Husky & Golden Retriever playing in the snow** — Autonomous, coordinated dog behaviors right along the snowdrifts:
   - Trotting & full-speed **snow zoomies** following the exact hill slopes, leaving fading paw prints and frosty breath wisps
@@ -75,7 +75,7 @@ SnowDock runs in **Auto** mode by default — it follows you seamlessly between 
 
 | Category | Apps Supported Out of the Box |
 | :--- | :--- |
-| **Editors & IDEs** | Zed, VS Code, VS Code Insiders, VSCodium, Cursor, Windsurf, Antigravity, Xcode, JetBrains (IntelliJ IDEA, GoLand, PyCharm, WebStorm, RustRover, CLion, Rider, PhpStorm, DataGrip, RubyMine, Android Studio, Fleet), Sublime Text, Nova, Neovide |
+| **Editors & IDEs** | Zed, VS Code, VS Code Insiders, VSCodium, Cursor, Windsurf, Xcode, JetBrains (IntelliJ IDEA, GoLand, PyCharm, WebStorm, RustRover, CLion, Rider, PhpStorm, DataGrip, RubyMine, Android Studio, Fleet), Sublime Text, Nova, Neovide |
 | **Terminals** | Ghostty, iTerm2, Warp, Kitty, WezTerm, Alacritty, macOS Terminal |
 | **Custom** | Pin to a single IDE or attach to **Every macOS App Window** via **`❄` → Attach To** |
 

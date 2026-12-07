@@ -59,7 +59,6 @@ enum WindowTracker {
         KnownIDE(id: "vscode", displayName: "VS Code", bundlePrefixes: ["com.microsoft.VSCode", "com.vscodium"], nameKeywords: ["visual studio code", "code - insiders", "vscodium"], statusBarHeight: 22),
         KnownIDE(id: "cursor", displayName: "Cursor", bundlePrefixes: ["com.todesktop.230313mzl4w4u92"], nameKeywords: ["cursor"], statusBarHeight: 22),
         KnownIDE(id: "windsurf", displayName: "Windsurf", bundlePrefixes: ["com.exafunction.windsurf"], nameKeywords: ["windsurf"], statusBarHeight: 22),
-        KnownIDE(id: "antigravity", displayName: "Antigravity", bundlePrefixes: ["com.google.antigravity"], nameKeywords: ["antigravity"], statusBarHeight: 24),
         KnownIDE(id: "xcode", displayName: "Xcode", bundlePrefixes: ["com.apple.dt.Xcode"], nameKeywords: ["xcode"], statusBarHeight: 26),
         KnownIDE(id: "jetbrains", displayName: "JetBrains IDEs", bundlePrefixes: ["com.jetbrains.", "com.google.android.studio"], nameKeywords: ["intellij", "goland", "pycharm", "webstorm", "rustrover", "clion", "rider", "phpstorm", "datagrip", "rubymine", "android studio", "fleet"], statusBarHeight: 26),
         KnownIDE(id: "sublime", displayName: "Sublime Text", bundlePrefixes: ["com.sublimetext."], nameKeywords: ["sublime text"], statusBarHeight: 24),
