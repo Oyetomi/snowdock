@@ -1,0 +1,23 @@
+name: Build macOS
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: macos-15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build SnowDock.app (Universal)
+        run: ./scripts/build.sh --universal
+
+      - name: Verify binary & CLI flags
+        run: |
+          file ./build/SnowDock.app/Contents/MacOS/SnowDock
+          ./build/SnowDock.app/Contents/MacOS/SnowDock --version
+          ./build/SnowDock.app/Contents/MacOS/SnowDock --help
